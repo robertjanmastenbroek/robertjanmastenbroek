@@ -24,6 +24,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/hub.css">
     <link rel="stylesheet" href="/assets/consent.css">
+    <link rel="stylesheet" href="/assets/video.css">
 
     <!-- Consent Mode v2 — denied until the visitor chooses -->
     <script>
@@ -152,18 +153,27 @@
     <section class="band" id="listen">
         <div class="wrap split">
             <div class="reveal">
-                <p class="eyebrow">New track</p>
-                <h2 class="h">Every Friday.<br><em>No label.</em></h2>
+                <p class="eyebrow">The voice</p>
+                <h2 class="h">Bare voice.<br><em>No production.</em></h2>
                 <p class="sub" style="margin-bottom:1.6rem;">
-                    Every track written, sung and produced on the island. Every master owned.
+                    One take, one microphone — the thing every track is built around. The
+                    productions are underneath, if you want them.
                 </p>
-                <a class="link-quiet" href="/links">Every platform →</a>
+                <p style="display:flex;gap:1.4rem;flex-wrap:wrap;margin:0;">
+                    <a class="link-quiet" href="/music">The catalogue →</a>
+                    <a class="link-quiet" href="/links">Every platform →</a>
+                </p>
             </div>
-            <div class="reveal" id="embed-slot">
-                <button class="btn btn--ghost" id="load-player" style="width:100%;justify-content:center;">
-                    ▶ Play the latest
+            <figure class="vc reveal" style="margin:0;">
+                <button class="vc-frame" data-yt="uo4_lOidVVM" data-title="Hero — cover by Robert-Jan Mastenbroek" aria-label="Play Hero, cover">
+                    <img src="https://i.ytimg.com/vi/uo4_lOidVVM/maxresdefault.jpg" alt="Robert-Jan Mastenbroek singing Hero" loading="lazy" width="1280" height="720">
+                    <span class="vc-play" aria-hidden="true"><span>▶</span></span>
                 </button>
-            </div>
+                <figcaption>
+                    <p class="vc-title">Hero</p>
+                    <p class="vc-meta"><a href="https://youtu.be/uo4_lOidVVM" target="_blank" rel="noopener">Enrique Iglesias · cover · one take</a></p>
+                </figcaption>
+            </figure>
         </div>
     </section>
 
@@ -235,14 +245,8 @@
     </div>
 
     <script src="/assets/hub.js"></script>
+    <script src="/assets/video.js"></script>
     <script src="/assets/consent.js"></script>
-    <script>
-        document.body.classList.remove('no-js');
-        document.getElementById('load-player').addEventListener('click', function () {
-            var slot = document.getElementById('embed-slot');
-            slot.innerHTML = '<iframe title="Latest track on Spotify" style="border:0;width:100%;height:152px;" src="https://open.spotify.com/embed/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>';
-            if (window.gtag) gtag('event', 'player_open', { page: 'hub' });
-        });
-    </script>
+    <script>document.body.classList.remove('no-js');</script>
 </body>
 </html>

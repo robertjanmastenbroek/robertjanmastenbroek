@@ -1,0 +1,98 @@
+/* Voice clips — click-to-play YouTube facades.
+   No iframe, no YouTube cookies and no 700 KB of player JS until a click. */
+
+.video-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+    margin-top: 2rem;
+}
+@media (min-width: 780px) {
+    .video-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+}
+
+.vc {
+    margin: 0;
+    background: #121216;
+    border: 1px solid rgba(200, 136, 58, 0.18);
+    transition: border-color 0.35s ease, transform 0.35s ease;
+}
+.vc:hover { border-color: rgba(200, 136, 58, 0.45); }
+
+.vc-frame {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: #000;
+    aspect-ratio: 16 / 9;
+    cursor: pointer;
+    overflow: hidden;
+}
+.vc-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 0.82;
+    transition: opacity 0.35s ease, transform 0.6s ease;
+}
+.vc-frame:hover img { opacity: 1; transform: scale(1.02); }
+
+.vc-play {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.vc-play span {
+    width: 62px; height: 62px;
+    border-radius: 50%;
+    border: 1px solid rgba(245, 241, 232, 0.55);
+    background: rgba(7, 7, 8, 0.45);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f5f1e8;
+    font-size: 1.1rem;
+    padding-left: 3px;
+    transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+.vc-frame:hover .vc-play span {
+    background: #c8883a;
+    border-color: #c8883a;
+    color: #0a0a0a;
+    transform: scale(1.06);
+}
+
+.vc iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.vc figcaption {
+    padding: 0.9rem 1rem 1.05rem;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.vc-title {
+    margin: 0 0 0.2rem;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #f5f1e8;
+}
+.vc-meta {
+    margin: 0;
+    font-size: 0.74rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #7a7266;
+}
+/* Always-works escape hatch: if an embed is blocked, the link still plays it */
+.vc-meta a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(200,136,58,0.25); }
+.vc-meta a:hover { color: #c8883a; border-color: #c8883a; }
