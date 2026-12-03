@@ -3,1776 +3,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JZG345ND51"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-JZG345ND51');
-    </script>
-    <title>Robert-Jan Mastenbroek — Melodic Afrohouse · Organic Electronic</title>
-    <meta name="description" content="Melodic Afrohouse with organic influences. Handpan, tribal percussion, Middle Eastern textures. New track every Friday — follow on Spotify.">
-    <meta name="keywords" content="Robert-Jan Mastenbroek, melodic afrohouse, organic house, afro house, ethnic electronic, Middle Eastern electronic, handpan, Tenerife DJ, Sunset Sessions, Holy Rave">
-    <meta property="og:title" content="Robert-Jan Mastenbroek — Melodic Afrohouse · Organic Electronic">
-    <meta property="og:description" content="Melodic Afrohouse · Organic House. Weekly sunset sessions in Tenerife. New track every week.">
+    <title>Robert-Jan Mastenbroek — singer, producer, and what he builds</title>
+    <meta name="description" content="Singer and producer. I built a company that raised six million euros, lost it at thirty, and worked out what a good life actually costs. Music, Price of Paradise, IslandSpots.">
+    <link rel="canonical" href="https://robertjanmastenbroek.com/">
+    <meta property="og:title" content="Robert-Jan Mastenbroek — singer, producer, and what he builds">
+    <meta property="og:description" content="Music. Price of Paradise. IslandSpots. Three things from one person — singer, producer, and creator of Holy Rave.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://robertjanmastenbroek.com/">
     <meta property="og:image" content="https://robertjanmastenbroek.com/images/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://robertjanmastenbroek.com/images/og-image.png">
     <meta name="theme-color" content="#0a0a0a">
-    <link rel="canonical" href="https://robertjanmastenbroek.com/">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "MusicGroup",
-      "name": "Robert-Jan Mastenbroek",
-      "alternateName": "RJM",
-      "url": "https://robertjanmastenbroek.com",
-      "image": "https://robertjanmastenbroek.com/images/og-image.png",
-      "description": "Dutch producer of melodic Afrohouse with organic influences. Creator of Holy Rave and Sunset Sessions in Tenerife.",
-      "genre": ["Melodic Afrohouse", "Organic House", "Afro House", "Ethnic Electronic", "Middle Eastern Electronic"],
-      "foundingLocation": {
-        "@type": "Place",
-        "name": "Tenerife, Spain"
-      },
-      "sameAs": [
-        "https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=spotify&utm_medium=social",
-        "https://music.apple.com/us/artist/robert-jan-mastenbroek/1875064180",
-        "https://www.instagram.com/robertjanmastenbroek/?utm_source=instagram&utm_medium=social",
-        "https://www.youtube.com/@robertjanmastenbroekofficial",
-        "https://tiktok.com/@robertjanmastenbroek"
-      ]
-    }
-    </script>
-    <!-- Favicons — Holy Rave flame mark -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/hub.css">
+    <link rel="stylesheet" href="/assets/consent.css">
 
-    <style>
-        /* ─────────────────────────────────────────────
-           ROBERT-JAN MASTENBROEK — "Desert Hour"
-           Melodic Afrohouse · Organic · Tribal
-           Design system v3 — 2026-05-25
-           ───────────────────────────────────────────── */
+    <!-- Consent Mode v2 — denied until the visitor chooses -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+            analytics_storage: 'denied', wait_for_update: 500
+        });
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JZG345ND51"></script>
+    <script>
+        gtag('js', new Date());
+        gtag('config', 'G-JZG345ND51', { anonymize_ip: true });
+    </script>
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        :root {
-            /* ── Core palette (LOCKED — do not touch without explicit approval) ── */
-            --dark: #0a0a0a;
-            --dark-rich: #0d0f14;
-            --bg-deep: #070708;
-            --card-bg: #121216;
-            --card-bg-warm: #15130f;
-            --gold: #d4af37;
-            --gold-soft: rgba(212, 175, 55, 0.65);
-            --gold-dim: rgba(212, 175, 55, 0.15);
-            --text: #f5f1e8;
-            --text-soft: #c9c4b6;
-            --text-mute: #7a7266;
-            --border-faint: rgba(212, 175, 55, 0.09);
-            --border-warm: rgba(200, 136, 58, 0.18);
-
-            /* ── Earth accents (nomadic / sacred / tribal) ── */
-            --terracotta: #b8532a;
-            --terracotta-soft: #9a4524;
-            --terracotta-glow: rgba(184, 83, 42, 0.22);
-            --indigo: #1a2a4a;
-            --indigo-deep: #0f1730;
-            --indigo-soft: rgba(26, 42, 74, 0.55);
-            --ochre: #c8883a;
-            --ochre-soft: rgba(200, 136, 58, 0.35);
-            --ochre-dim: rgba(200, 136, 58, 0.18);
-
-            /* ── Typography ── */
-            --font-serif: 'Cormorant Garamond', Georgia, serif;
-            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-
-            /* ── Motion ── */
-            --ease-warm: cubic-bezier(0.4, 0, 0.2, 1);
-            --ease-slow: cubic-bezier(0.19, 1, 0.22, 1);
-
-            /* ── Layout ── */
-            --max: 1200px;
-            --max-narrow: 780px;
-        }
-
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: var(--font-sans);
-            font-weight: 300;
-            background: var(--dark);
-            color: var(--text);
-            line-height: 1.7;
-            overflow-x: hidden;
-            font-feature-settings: "kern" 1, "liga" 1, "ss01" 1;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        /* ── Grain overlay — warm dust ── */
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 10000;
-            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.82 0 0 0 0 0.55 0 0 0 0 0.23 0 0 0 0.7 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
-            opacity: 0.08;
-            mix-blend-mode: overlay;
-        }
-
-        ::selection { background: var(--terracotta); color: var(--text); }
-
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: var(--bg-deep); }
-        ::-webkit-scrollbar-thumb { background: var(--border-warm); }
-        ::-webkit-scrollbar-thumb:hover { background: var(--ochre); }
-
-        /* ── The Sigil ── */
-        .sigil {
-            display: inline-block;
-            width: 28px;
-            height: 28px;
-            color: currentColor;
-            flex-shrink: 0;
-        }
-        .sigil--xs { width: 12px; height: 12px; }
-        .sigil--sm { width: 18px; height: 18px; }
-        .sigil--md { width: 32px; height: 32px; }
-        .sigil--lg { width: 72px; height: 72px; }
-        .sigil--hero { width: 110px; height: 110px; }
-
-        /* ── Atmosphere layer ── */
-        .atmosphere {
-            position: absolute;
-            inset: 0;
-            overflow: hidden;
-            pointer-events: none;
-            z-index: 0;
-        }
-        .atmosphere::before,
-        .atmosphere::after {
-            content: '';
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(120px);
-            will-change: opacity;
-        }
-        .atmosphere::before {
-            width: 60vw; height: 60vw;
-            top: -18vw; right: -12vw;
-            background: radial-gradient(circle, rgba(184, 83, 42, 0.38) 0%, transparent 70%);
-            animation: drift-warm 24s var(--ease-warm) infinite alternate;
-        }
-        .atmosphere::after {
-            width: 50vw; height: 50vw;
-            bottom: -12vw; left: -15vw;
-            background: radial-gradient(circle, rgba(26, 42, 74, 0.55) 0%, transparent 70%);
-            animation: drift-cool 30s var(--ease-warm) infinite alternate;
-        }
-        @keyframes drift-warm {
-            0%   { transform: translate(0, 0); opacity: 0.9; }
-            100% { transform: translate(-5vw, 4vw); opacity: 0.6; }
-        }
-        @keyframes drift-cool {
-            0%   { transform: translate(0, 0); opacity: 0.7; }
-            100% { transform: translate(6vw, -3vw); opacity: 1; }
-        }
-
-        /* ─────────────────────────────────────────────
-           NAVIGATION
-           ───────────────────────────────────────────── */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background: rgba(10, 10, 10, 0.72);
-            backdrop-filter: blur(20px) saturate(140%);
-            -webkit-backdrop-filter: blur(20px) saturate(140%);
-            z-index: 100;
-            border-bottom: 1px solid var(--border-faint);
-            transition: background 0.4s var(--ease-warm), border-color 0.4s var(--ease-warm);
-        }
-        nav.scrolled {
-            background: rgba(7, 7, 8, 0.92);
-            border-bottom-color: var(--border-warm);
-        }
-        nav .container {
-            max-width: var(--max);
-            margin: 0 auto;
-            padding: 1.25rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 2rem;
-        }
-        .nav-brand {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            color: var(--text);
-            text-decoration: none;
-        }
-        .nav-brand .sigil { color: var(--ochre); }
-        .nav-brand-name {
-            font-family: var(--font-serif);
-            font-size: 1.05rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-        }
-        .nav-brand-name em {
-            color: var(--ochre);
-            font-style: italic;
-            font-weight: 400;
-        }
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 2.5rem;
-            align-items: center;
-        }
-        nav ul a {
-            color: var(--text-soft);
-            text-decoration: none;
-            font-size: 0.74rem;
-            font-weight: 500;
-            letter-spacing: 0.22em;
-            text-transform: uppercase;
-            transition: color 0.3s var(--ease-warm);
-            position: relative;
-            padding: 0.25rem 0;
-        }
-        nav ul a::after {
-            content: '';
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 0;
-            height: 1px;
-            background: var(--terracotta);
-            transition: width 0.35s var(--ease-warm);
-        }
-        nav ul a:hover { color: var(--text); }
-        nav ul a:hover::after { width: 100%; }
-
-        .menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0.5rem;
-            color: var(--text);
-        }
-        .menu-toggle span {
-            display: block;
-            width: 22px;
-            height: 1px;
-            background: currentColor;
-            margin: 6px 0;
-            transition: 0.3s;
-        }
-
-        /* ─────────────────────────────────────────────
-           HERO
-           ───────────────────────────────────────────── */
-        .hero {
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            padding: 9rem 2rem 5rem;
-            background: linear-gradient(180deg, var(--indigo-deep) 0%, var(--dark-rich) 55%, var(--dark) 100%);
-            overflow: hidden;
-        }
-        .hero-frame {
-            position: relative;
-            z-index: 2;
-            max-width: var(--max);
-            margin: 0 auto;
-            width: 100%;
-            display: grid;
-            grid-template-columns: 1.15fr 0.85fr;
-            gap: 5rem;
-            align-items: center;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            font-size: 0.72rem;
-            letter-spacing: 0.3em;
-            text-transform: uppercase;
-            color: var(--ochre);
-            margin-bottom: 2.5rem;
-            font-weight: 500;
-        }
-        .eyebrow .pin {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--terracotta);
-            box-shadow: 0 0 14px var(--terracotta), 0 0 3px var(--terracotta);
-            animation: ember 3.4s var(--ease-warm) infinite;
-        }
-        @keyframes ember {
-            0%, 100% { opacity: 0.55; transform: scale(0.85); }
-            50%      { opacity: 1;     transform: scale(1.25); }
-        }
-
-        .hero h1 {
-            font-family: var(--font-serif);
-            font-weight: 400;
-            font-size: clamp(3.25rem, 7vw, 6rem);
-            line-height: 0.98;
-            letter-spacing: -0.015em;
-            margin-bottom: 2.25rem;
-            display: flex;
-            flex-direction: column;
-            gap: 0.1em;
-        }
-        .hero h1 .h1-top {
-            color: var(--text);
-        }
-        .hero h1 .h1-bottom {
-            font-style: italic;
-            font-weight: 300;
-            color: var(--gold);
-            margin-left: clamp(1rem, 3vw, 2.5rem);
-            position: relative;
-        }
-        .hero h1 .h1-bottom::before {
-            content: '';
-            position: absolute;
-            left: -1.5rem;
-            top: 50%;
-            width: 0.75rem;
-            height: 1px;
-            background: var(--terracotta);
-            transform: translateY(-50%);
-        }
-
-        .lede {
-            font-size: 1.125rem;
-            line-height: 1.75;
-            color: var(--text-soft);
-            max-width: 32rem;
-            margin-bottom: 2.5rem;
-            font-weight: 300;
-        }
-        .lede em {
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-weight: 500;
-            color: var(--ochre);
-            font-size: 1.25rem;
-            letter-spacing: 0.01em;
-        }
-
-        .hero-cta {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin-bottom: 1.25rem;
-        }
-
-        .hero-secondary {
-            display: flex;
-            align-items: center;
-            gap: 1.25rem;
-            font-size: 0.75rem;
-            letter-spacing: 0.22em;
-            text-transform: uppercase;
-            color: var(--text-mute);
-            margin-bottom: 1.5rem;
-        }
-        .hero-secondary a {
-            color: var(--text-soft);
-            text-decoration: none;
-            transition: color 0.3s var(--ease-warm);
-        }
-        .hero-secondary a:hover { color: var(--ochre); }
-        .hero-secondary .dot {
-            width: 3px;
-            height: 3px;
-            background: var(--ochre);
-            border-radius: 50%;
-            opacity: 0.5;
-        }
-
-        .hero-wa {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            font-size: 0.76rem;
-            font-weight: 500;
-            letter-spacing: 0.14em;
-            color: var(--text-soft);
-            text-decoration: none;
-            padding: 0.6rem 1.2rem;
-            border: 1px solid rgba(37, 211, 102, 0.25);
-            background: rgba(37, 211, 102, 0.07);
-            transition: all 0.35s var(--ease-warm);
-        }
-        .hero-wa:hover {
-            background: #25D366;
-            border-color: #25D366;
-            color: #fff;
-            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.2);
-        }
-        .hero-wa svg { width: 16px; height: 16px; }
-
-        /* Portrait */
-        .hero-portrait {
-            position: relative;
-            aspect-ratio: 3/4;
-            max-width: 420px;
-            justify-self: end;
-            width: 100%;
-        }
-        .hero-portrait-inner {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
-        .hero-portrait img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-            filter: contrast(1.06) saturate(0.82);
-            transition: transform 1.2s var(--ease-slow);
-        }
-        .hero-portrait:hover img { transform: scale(1.03); }
-        .hero-portrait-inner::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background:
-                linear-gradient(180deg, transparent 50%, rgba(10,10,10,0.5) 100%),
-                linear-gradient(90deg, rgba(26,42,74,0.15) 0%, transparent 50%);
-            pointer-events: none;
-        }
-        .hero-portrait::before {
-            content: '';
-            position: absolute;
-            inset: -12px;
-            border: 1px solid var(--ochre-soft);
-            pointer-events: none;
-        }
-        .hero-portrait::after {
-            content: '';
-            position: absolute;
-            left: -4rem; right: -4rem;
-            bottom: -5rem;
-            height: 70%;
-            background: radial-gradient(ellipse at bottom, var(--terracotta-glow) 0%, transparent 70%);
-            filter: blur(60px);
-            pointer-events: none;
-            z-index: -1;
-        }
-        .hero-portrait .sigil--hero {
-            position: absolute;
-            top: -3rem;
-            right: -3rem;
-            color: var(--ochre);
-            opacity: 0.55;
-            animation: breathe 9s var(--ease-warm) infinite;
-            z-index: 3;
-        }
-        @keyframes breathe {
-            0%, 100% { transform: scale(1) rotate(0deg);    opacity: 0.45; }
-            50%      { transform: scale(1.05) rotate(8deg); opacity: 0.75; }
-        }
-
-        /* ── Hero stats bar ── */
-        .hero-stats {
-            display: flex;
-            gap: 2rem;
-            margin-top: 2rem;
-            flex-wrap: wrap;
-        }
-        .hero-stat {
-            text-align: center;
-            min-width: 80px;
-        }
-        .hero-stat .num {
-            font-family: var(--font-serif);
-            font-size: 1.5rem;
-            font-weight: 500;
-            color: var(--gold);
-            line-height: 1;
-        }
-        .hero-stat .num.live {
-            color: var(--terracotta);
-            animation: pulse-urgent 2s var(--ease-warm) infinite;
-        }
-        .hero-stat .label {
-            font-size: 0.62rem;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            color: var(--text-mute);
-            margin-top: 0.3rem;
-            font-weight: 500;
-        }
-        .hero-stat-divider {
-            width: 1px;
-            background: var(--border-faint);
-            align-self: stretch;
-        }
-
-        .platforms-pivot {
-            margin: 1.25rem 0 0;
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-size: 0.95rem;
-            color: var(--text-mute);
-            letter-spacing: 0.015em;
-            line-height: 1.6;
-        }
-        .platforms-pivot a {
-            color: var(--ochre);
-            text-decoration: none;
-            border-bottom: 1px solid var(--ochre-soft);
-            padding-bottom: 1px;
-            margin-left: 0.15rem;
-            transition: color 0.35s var(--ease-warm), border-color 0.35s var(--ease-warm);
-            white-space: nowrap;
-        }
-        .platforms-pivot a:hover,
-        .platforms-pivot a:focus-visible {
-            color: var(--terracotta);
-            border-color: var(--terracotta);
-            outline: none;
-        }
-
-        /* ─────────────────────────────────────────────
-           BUTTONS
-           ───────────────────────────────────────────── */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            padding: 1.05rem 2.25rem;
-            font-family: var(--font-sans);
-            font-size: 0.76rem;
-            font-weight: 600;
-            letter-spacing: 0.24em;
-            text-transform: uppercase;
-            text-decoration: none;
-            cursor: pointer;
-            border: 1px solid transparent;
-            transition: all 0.45s var(--ease-warm);
-            position: relative;
-            overflow: hidden;
-            white-space: nowrap;
-        }
-        .btn svg { width: 18px; height: 18px; }
-        .btn-primary {
-            background: var(--gold);
-            color: var(--dark);
-            border-color: var(--gold);
-        }
-        .btn-primary::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.22), transparent);
-            transform: translateX(-110%);
-            transition: transform 0.75s var(--ease-warm);
-        }
-        .btn-primary:hover::after { transform: translateX(110%); }
-        .btn-primary:hover {
-            background: var(--terracotta);
-            border-color: var(--terracotta);
-            color: var(--text);
-            box-shadow: 0 12px 36px var(--terracotta-glow);
-            transform: translateY(-1px);
-        }
-        .btn-ghost {
-            background: transparent;
-            color: var(--ochre);
-            border-color: var(--ochre-dim);
-        }
-        .btn-ghost:hover {
-            border-color: var(--ochre);
-            color: var(--text);
-            background: var(--ochre-dim);
-        }
-
-        /* ─────────────────────────────────────────────
-           SECTION STRUCTURE
-           ───────────────────────────────────────────── */
-        section.section {
-            padding: 8rem 2rem;
-            max-width: var(--max);
-            margin: 0 auto;
-            position: relative;
-        }
-        section.section--narrow { max-width: var(--max-narrow); }
-
-        .section-head {
-            text-align: center;
-            margin-bottom: 4.5rem;
-        }
-        .section-eyebrow {
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-size: 1rem;
-            color: var(--terracotta);
-            letter-spacing: 0.2em;
-            margin-bottom: 1rem;
-            font-weight: 400;
-        }
-        .section-head h2 {
-            font-family: var(--font-serif);
-            font-weight: 400;
-            font-size: clamp(2.4rem, 5.5vw, 3.75rem);
-            letter-spacing: -0.005em;
-            line-height: 1.08;
-        }
-        .section-head h2 em {
-            font-style: italic;
-            color: var(--ochre);
-            font-weight: 300;
-        }
-        .section-sub {
-            font-size: 1.05rem;
-            color: var(--text-soft);
-            max-width: 540px;
-            margin: 1.25rem auto 0;
-            line-height: 1.75;
-            font-weight: 300;
-        }
-
-        .divider {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 1.25rem;
-            max-width: 260px;
-            margin: 2rem auto 0;
-            color: var(--ochre);
-        }
-        .divider .line {
-            height: 1px;
-            flex: 1;
-            background: linear-gradient(90deg, transparent, var(--ochre-soft) 50%, transparent);
-        }
-
-        /* ─────────────────────────────────────────────
-           MUSIC
-           ───────────────────────────────────────────── */
-        .music-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 2rem;
-            max-width: 720px;
-            margin: 0 auto;
-        }
-        .music-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-faint);
-            overflow: hidden;
-            transition: all 0.5s var(--ease-warm);
-            position: relative;
-        }
-        .music-card:hover {
-            border-color: var(--terracotta);
-            box-shadow: 0 24px 60px var(--terracotta-glow), 0 0 0 1px var(--terracotta-soft);
-            transform: translateY(-4px);
-        }
-        .spotify-embed {
-            width: 100%;
-            height: 352px;
-            border: none;
-            display: block;
-        }
-
-        .catalogue-cta {
-            text-align: center;
-            margin-top: 3rem;
-        }
-
-        .catalogue-section {
-            margin-top: 6rem;
-        }
-        .catalogue-tag {
-            text-align: center;
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-size: 1rem;
-            color: var(--ochre);
-            letter-spacing: 0.18em;
-            margin-bottom: 2rem;
-        }
-
-        /* ─────────────────────────────────────────────
-           EVENTS — Sunset Sessions / Holy Rave
-           ───────────────────────────────────────────── */
-        #event {
-            position: relative;
-            background-image: url('images/sunset-session-1.png');
-            background-size: cover;
-            background-position: center top;
-            background-attachment: scroll;
-            padding: 11rem 2rem;
-            max-width: 100%;
-            margin: 0;
-            overflow: hidden;
-        }
-        #event::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background:
-                radial-gradient(ellipse at center, transparent 0%, rgba(10,10,10,0.65) 50%, rgba(10,10,10,0.92) 100%),
-                linear-gradient(180deg, rgba(15,23,48,0.75) 0%, rgba(10,10,10,0.9) 100%);
-            z-index: 0;
-        }
-        #event::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background:
-                radial-gradient(circle at 20% 30%, rgba(184, 83, 42, 0.18), transparent 50%),
-                radial-gradient(circle at 80% 70%, rgba(26, 42, 74, 0.3), transparent 50%);
-            z-index: 1;
-        }
-        #event .section-head,
-        #event .event-card {
-            position: relative;
-            z-index: 2;
-            max-width: var(--max);
-            margin-left: auto;
-            margin-right: auto;
-        }
-        #event .section-head h2,
-        #event .section-head .section-sub {
-            text-shadow: 0 2px 24px rgba(0,0,0,0.9);
-        }
-
-        .event-card {
-            background: rgba(10, 10, 10, 0.6);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid var(--ochre-soft);
-            padding: 3.5rem 3rem;
-            max-width: 680px;
-            margin: 0 auto;
-            text-align: center;
-            position: relative;
-        }
-        .event-card::before,
-        .event-card::after {
-            content: '';
-            position: absolute;
-            width: 18px; height: 18px;
-            border: 1px solid var(--terracotta);
-        }
-        .event-card::before {
-            top: -1px; left: -1px;
-            border-right: none;
-            border-bottom: none;
-        }
-        .event-card::after {
-            bottom: -1px; right: -1px;
-            border-left: none;
-            border-top: none;
-        }
-        .event-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--terracotta-glow);
-            color: var(--ochre);
-            padding: 0.45rem 1.25rem;
-            font-size: 0.72rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.2em;
-            margin-bottom: 1.75rem;
-            border: 1px solid var(--terracotta);
-        }
-        .event-badge .pin {
-            width: 5px;
-            height: 5px;
-            background: var(--terracotta);
-            border-radius: 50%;
-            animation: ember 3s var(--ease-warm) infinite;
-        }
-        .event-card h3 {
-            font-family: var(--font-serif);
-            font-size: clamp(2rem, 4vw, 2.75rem);
-            font-weight: 400;
-            margin-bottom: 0.75rem;
-            line-height: 1.1;
-            letter-spacing: -0.005em;
-        }
-        .event-card h3 em {
-            font-style: italic;
-            color: var(--ochre);
-        }
-        .event-card .event-details {
-            color: var(--text-soft);
-            margin: 1.5rem 0 2.5rem;
-            font-weight: 300;
-        }
-        .event-card .event-details span {
-            display: block;
-            margin: 0.6rem 0;
-            font-size: 0.95rem;
-            letter-spacing: 0.02em;
-        }
-
-        .spots-indicator {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.72rem;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--ochre);
-            font-weight: 500;
-            margin-bottom: 1.75rem;
-        }
-        .spots-indicator .count {
-            font-family: var(--font-serif);
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--text);
-        }
-        .spots-indicator .count.urgent {
-            color: var(--terracotta);
-            animation: pulse-urgent 2s var(--ease-warm) infinite;
-        }
-        @keyframes pulse-urgent {
-            0%, 100% { opacity: 1; }
-            50%      { opacity: 0.5; }
-        }
-
-        /* ─────────────────────────────────────────────
-           STORY HOOK
-           ───────────────────────────────────────────── */
-        #story {
-            padding-top: 9rem;
-            padding-bottom: 9rem;
-        }
-        .story-pull {
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-weight: 300;
-            font-size: clamp(1.4rem, 2.5vw, 1.85rem);
-            line-height: 1.55;
-            color: var(--text);
-            padding: 0 2.5rem;
-            max-width: 640px;
-            margin: 0 auto;
-            position: relative;
-            text-align: left;
-        }
-        .story-pull::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0.5em;
-            bottom: 0.5em;
-            width: 2px;
-            background: linear-gradient(180deg, var(--terracotta), var(--ochre));
-        }
-        .story-pull em {
-            color: var(--ochre);
-            font-style: italic;
-        }
-        .story-foot {
-            text-align: center;
-            margin-top: 3rem;
-        }
-        .link-arrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            font-size: 0.76rem;
-            letter-spacing: 0.28em;
-            text-transform: uppercase;
-            color: var(--ochre);
-            text-decoration: none;
-            padding: 0.5rem 0;
-            border-bottom: 1px solid var(--ochre-dim);
-            transition: all 0.35s var(--ease-warm);
-            font-weight: 500;
-        }
-        .link-arrow span { transition: transform 0.35s var(--ease-warm); }
-        .link-arrow:hover { color: var(--terracotta); border-color: var(--terracotta); }
-        .link-arrow:hover span { transform: translateX(8px); }
-
-        .artist-embed {
-            max-width: 720px;
-            margin: 4rem auto 0;
-            padding: 0 2rem;
-        }
-
-        /* ─────────────────────────────────────────────
-           EMAIL
-           ───────────────────────────────────────────── */
-        .email-section {
-            background: var(--bg-deep);
-            border-top: 1px solid var(--border-faint);
-            border-bottom: 1px solid var(--border-faint);
-            padding: 7rem 2rem;
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-        .email-section::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background:
-                radial-gradient(ellipse at center top, rgba(200, 136, 58, 0.08), transparent 60%),
-                url('images/sunset-session-5.png') center/cover no-repeat;
-            opacity: 0.06;
-            pointer-events: none;
-        }
-        .email-inner {
-            max-width: 520px;
-            margin: 0 auto;
-            position: relative;
-        }
-        .email-section .section-eyebrow { margin-bottom: 0.75rem; }
-        .email-section h2 {
-            font-family: var(--font-serif);
-            font-size: clamp(2rem, 4.5vw, 2.8rem);
-            font-weight: 400;
-            margin-bottom: 1rem;
-            letter-spacing: -0.005em;
-        }
-        .email-section h2 em {
-            font-style: italic;
-            color: var(--ochre);
-        }
-        .email-section .sub {
-            color: var(--text-soft);
-            font-size: 1rem;
-            margin-bottom: 2.25rem;
-            line-height: 1.7;
-            font-weight: 300;
-        }
-        .email-form {
-            display: flex;
-            max-width: 440px;
-            margin: 0 auto 1rem;
-            border: 1px solid var(--border-warm);
-            overflow: hidden;
-            transition: border-color 0.3s var(--ease-warm);
-            background: rgba(10, 10, 10, 0.6);
-        }
-        .email-form:focus-within { border-color: var(--ochre); }
-        .email-form input {
-            flex: 1;
-            padding: 1.05rem 1.25rem;
-            background: transparent;
-            border: none;
-            outline: none;
-            color: var(--text);
-            font-size: 0.95rem;
-            font-family: var(--font-sans);
-            font-weight: 300;
-            letter-spacing: 0.02em;
-        }
-        .email-form input::placeholder { color: var(--text-mute); }
-        .email-form button {
-            padding: 1rem 1.75rem;
-            background: var(--ochre);
-            color: var(--dark);
-            border: none;
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.22em;
-            text-transform: uppercase;
-            cursor: pointer;
-            font-family: var(--font-sans);
-            transition: background 0.3s var(--ease-warm), color 0.3s var(--ease-warm);
-            white-space: nowrap;
-        }
-        .email-form button:hover { background: var(--terracotta); color: var(--text); }
-        .email-form button:disabled { opacity: 0.6; cursor: wait; }
-        .email-note { font-size: 0.75rem; color: var(--text-mute); letter-spacing: 0.08em; }
-        .email-success {
-            color: var(--ochre);
-            font-size: 1.1rem;
-            display: none;
-            font-family: var(--font-serif);
-            font-style: italic;
-        }
-
-        /* ─────────────────────────────────────────────
-           FOOTER
-           ───────────────────────────────────────────── */
-        footer {
-            background: var(--bg-deep);
-            border-top: 1px solid var(--border-warm);
-            padding: 5rem 2rem 2.5rem;
-            position: relative;
-        }
-        .footer-grid {
-            max-width: var(--max);
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 4rem;
-        }
-        .footer-brand h4 {
-            font-family: var(--font-serif);
-            font-size: 1.5rem;
-            font-weight: 500;
-            letter-spacing: 0.04em;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-        .footer-brand h4 .sigil { color: var(--ochre); }
-        .footer-brand p {
-            color: var(--text-soft);
-            font-size: 0.92rem;
-            line-height: 1.75;
-            font-weight: 300;
-            max-width: 440px;
-        }
-        .footer-links h5 {
-            font-size: 0.72rem;
-            text-transform: uppercase;
-            letter-spacing: 0.28em;
-            margin-bottom: 1.5rem;
-            color: var(--ochre);
-            font-weight: 600;
-            font-family: var(--font-sans);
-        }
-        .footer-links ul { list-style: none; }
-        .footer-links li { margin-bottom: 0.75rem; }
-        .footer-links a {
-            color: var(--text-soft);
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: color 0.3s var(--ease-warm);
-            font-weight: 300;
-        }
-        .footer-links a:hover { color: var(--ochre); }
-
-        .social-links {
-            display: flex;
-            gap: 0.6rem;
-            margin-top: 1.75rem;
-            flex-wrap: wrap;
-        }
-        .social-links a {
-            width: 40px;
-            height: 40px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: transparent;
-            border: 1px solid var(--border-warm);
-            color: var(--text-soft);
-            transition: all 0.35s var(--ease-warm);
-        }
-        .social-links a:hover {
-            color: var(--dark);
-            background: var(--ochre);
-            border-color: var(--ochre);
-            transform: translateY(-2px);
-        }
-        .social-links svg { width: 16px; height: 16px; }
-
-        .footer-bottom {
-            max-width: var(--max);
-            margin: 3.5rem auto 0;
-            padding-top: 2rem;
-            border-top: 1px solid var(--border-faint);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-        }
-        .footer-bottom p {
-            color: var(--text-mute);
-            font-size: 0.78rem;
-            letter-spacing: 0.08em;
-        }
-        .footer-bottom em {
-            font-family: var(--font-serif);
-            font-style: italic;
-            color: var(--ochre);
-            font-size: 0.92rem;
-            letter-spacing: 0.12em;
-        }
-
-        /* ─────────────────────────────────────────────
-           REVEAL
-           ───────────────────────────────────────────── */
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.9s var(--ease-slow), transform 0.9s var(--ease-slow);
-        }
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* ─────────────────────────────────────────────
-           RESPONSIVE
-           ───────────────────────────────────────────── */
-        @media (max-width: 980px) {
-            .hero { padding: 8rem 1.5rem 4rem; }
-            .hero-frame { grid-template-columns: 1fr; gap: 3rem; text-align: center; }
-            .hero h1 { align-items: center; }
-            .hero h1 .h1-bottom { margin-left: 0; }
-            .hero h1 .h1-bottom::before { display: none; }
-            .eyebrow { justify-content: center; }
-            .lede { margin-left: auto; margin-right: auto; }
-            .hero-cta, .hero-secondary { justify-content: center; }
-            .hero-portrait { justify-self: center; max-width: 320px; }
-            .hero-portrait .sigil--hero { width: 80px; height: 80px; top: -2rem; right: -2rem; }
-            .hero-wa { display: flex; justify-content: center; max-width: 280px; margin: 0 auto; }
-            .footer-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
-            .footer-brand { grid-column: 1 / -1; }
-        }
-        @media (max-width: 720px) {
-            nav .container { padding: 1rem 1.25rem; gap: 1rem; }
-            .nav-brand-name { display: none; }
-            nav ul { display: none; }
-            nav ul.active {
-                display: flex;
-                flex-direction: column;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(7, 7, 8, 0.98);
-                padding: 2rem;
-                gap: 1.5rem;
-                border-bottom: 1px solid var(--border-warm);
-            }
-            .menu-toggle { display: block; }
-
-            section.section { padding: 5.5rem 1.5rem; }
-
-            #event { padding: 7rem 1.5rem; }
-            .event-card { padding: 2.5rem 1.5rem; }
-
-            .footer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-            .footer-bottom { flex-direction: column; text-align: center; }
-
-            .email-form { flex-direction: column; }
-            .email-form input { border-bottom: 1px solid var(--border-warm); }
-
-            .story-pull { padding: 0 1.5rem; font-size: 1.25rem; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            *,
-            *::before,
-            *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-                scroll-behavior: auto !important;
-            }
-        }
-    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://robertjanmastenbroek.com/#person",
+          "name": "Robert-Jan Mastenbroek",
+          "alternateName": ["RJM", "Robert Jan Mastenbroek"],
+          "url": "https://robertjanmastenbroek.com/",
+          "image": "https://robertjanmastenbroek.com/images/robert-jan-profile-new.png",
+          "jobTitle": "Singer and producer",
+          "description": "Dutch singer and producer based in Tenerife. Melodic afrohouse with organic influences, creator of Holy Rave, founder of Price of Paradise and IslandSpots.",
+          "knowsAbout": ["Electronic music", "singing", "music production", "island travel", "cost of living"],
+          "homeLocation": { "@type": "Place", "name": "Tenerife, Spain" },
+          "sameAs": [
+            "https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds",
+            "https://music.apple.com/us/artist/robert-jan-mastenbroek/1875064180",
+            "https://www.youtube.com/@robertjanmastenbroekofficial",
+            "https://www.instagram.com/robertjanmastenbroek/",
+            "https://tiktok.com/@robertjanmastenbroek",
+            "https://facebook.com/rjmastenbroek"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://robertjanmastenbroek.com/#website",
+          "url": "https://robertjanmastenbroek.com/",
+          "name": "Robert-Jan Mastenbroek",
+          "publisher": { "@id": "https://robertjanmastenbroek.com/#person" },
+          "inLanguage": "en"
+        }
+      ]
+    }
+    </script>
 </head>
-<body>
+<body class="no-js">
 
-    <!-- ═══ SIGIL DEFINITION ═══ -->
     <svg width="0" height="0" aria-hidden="true" style="position:absolute;">
         <defs>
             <symbol id="sigil" viewBox="0 0 100 100">
                 <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.35"/>
                 <circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.55"/>
-                <path d="M50 8 L58 42 L92 50 L58 58 L50 92 L42 58 L8 50 L42 42 Z"
-                      fill="none" stroke="currentColor" stroke-width="0.7"/>
-                <path d="M50 24 L56 44 L76 50 L56 56 L50 76 L44 56 L24 50 L44 44 Z"
-                      fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.7"/>
-                <circle cx="50" cy="4"  r="1.2" fill="currentColor"/>
+                <path d="M50 8 L58 42 L92 50 L58 58 L50 92 L42 58 L8 50 L42 42 Z" fill="none" stroke="currentColor" stroke-width="0.7"/>
+                <path d="M50 24 L56 44 L76 50 L56 56 L50 76 L44 56 L24 50 L44 44 Z" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.7"/>
+                <circle cx="50" cy="4" r="1.2" fill="currentColor"/>
                 <circle cx="50" cy="96" r="1.2" fill="currentColor"/>
-                <circle cx="4"  cy="50" r="1.2" fill="currentColor"/>
+                <circle cx="4" cy="50" r="1.2" fill="currentColor"/>
                 <circle cx="96" cy="50" r="1.2" fill="currentColor"/>
                 <circle cx="50" cy="50" r="1.8" fill="currentColor"/>
             </symbol>
         </defs>
     </svg>
 
-    <!-- ═══ NAVIGATION ═══ -->
-    <nav id="siteNav">
-        <div class="container">
-            <a href="/" class="nav-brand">
-                <svg class="sigil sigil--sm"><use href="#sigil"/></svg>
-                <span class="nav-brand-name">Robert-Jan <em>Mastenbroek</em></span>
+    <nav class="site-nav">
+        <div class="wrap">
+            <a class="nav-brand" href="/">
+                <svg class="sigil" aria-hidden="true"><use href="#sigil"/></svg>
+                Robert-Jan <em>Mastenbroek</em>
             </a>
-            <button class="menu-toggle" onclick="toggleMenu(this)"
-                    aria-label="Toggle navigation menu"
-                    aria-expanded="false"
-                    aria-controls="navMenu">
+            <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
                 <span></span><span></span><span></span>
             </button>
-            <ul id="navMenu">
-                <li><a href="#music">Music</a></li>
-                <li><a href="/holy-rave">Events</a></li>
-                <li><a href="/story">Story</a></li>
+            <ul class="nav-links" id="navMenu">
+                <li><a href="/music">Music</a></li>
+                <li><a href="/paradise">Paradise</a></li>
+                <li><a href="/islandspots">IslandSpots</a></li>
+                <li><a href="/about">About</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- ═══ HERO ═══ -->
-    <section class="hero">
-        <div class="atmosphere"></div>
-        <div class="hero-frame">
-            <div class="hero-copy reveal">
-                <p class="eyebrow"><span class="pin"></span>Melodic Afrohouse &middot; Organic Electronic</p>
-                <h1>
-                    <span class="h1-top">Ancient truth.</span>
-                    <span class="h1-bottom">Future sound.</span>
-                </h1>
-                <p class="lede">
-                    Warm percussion, handpan textures, Middle Eastern depth — music for sunsets, dancefloors, and the moments in between.
-                    <em>New track every Friday.</em>
-                </p>
-                <div class="hero-cta">
-                    <a href="https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=spotify&utm_medium=social" target="_blank" class="btn btn-ghost">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
-                        </svg>
-                        Listen on Spotify
-                    </a>
-                    <a id="heroTicketsBtn" href="/holy-rave" class="btn btn-primary" style="display:none;">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-                        Reserve Your Spot
-                    </a>
-                </div>
-                <div class="hero-stats" id="heroStats">
-                    <div class="hero-stat">
-                        <div class="num" id="statTracks">36</div>
-                        <div class="label">Tracks</div>
-                    </div>
-                    <div class="hero-stat-divider"></div>
-                    <div class="hero-stat">
-                        <div class="num" id="statListeners">—</div>
-                        <div class="label">Spotify Monthly</div>
-                    </div>
-                    <div class="hero-stat-divider"></div>
-                    <div class="hero-stat">
-                        <div class="num" id="statNextDate">—</div>
-                        <div class="label">Next Event</div>
-                    </div>
-                    <div class="hero-stat-divider"></div>
-                    <div class="hero-stat">
-                        <div class="num live" id="statSpotsLeft">—</div>
-                        <div class="label">Spots Left</div>
-                    </div>
-                    <div class="hero-stat-divider"></div>
-                    <div class="hero-stat">
-                        <div class="num" id="statVelocity">—</div>
-                        <div class="label">Taken Today</div>
-                    </div>
-                </div>
-                <div id="heroCta" style="display:none;margin-top:1.5rem;">
-                    <a href="/holy-rave" class="btn btn-primary" id="heroReserveBtn">
-                        Get Your Tickets <span style="font-weight:300;font-size:0.7rem;letter-spacing:0.04em;text-transform:none;margin-left:0.25rem;">→</span>
-                    </a>
-                    <p style="font-size:0.68rem;color:var(--text-mute);margin-top:0.6rem;letter-spacing:0.06em;">€1 minimum · You + 1 friend included</p>
-                </div>
-                <p class="platforms-pivot">Also on Apple Music, Amazon Music, SoundCloud — <a href="/links">every platform &rarr;</a></p>
-            </div>
-            <div class="hero-portrait reveal">
-                <svg class="sigil sigil--hero"><use href="#sigil"/></svg>
-                <div class="hero-portrait-inner">
-                    <img src="/images/robert-jan-profile-new.png"
-                         alt="Robert-Jan Mastenbroek — melodic Afrohouse producer, Tenerife"
-                         width="420" height="560"
-                         loading="eager" decoding="async">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══ MUSIC ═══ -->
-    <section id="music" class="section">
-        <header class="section-head reveal">
-            <p class="section-eyebrow">Track 01</p>
-            <h2>The <em>Catalogue</em></h2>
-            <p class="section-sub">Melodic Afrohouse with organic influences — warm percussion, handpan, Middle Eastern textures. Built for sunsets and dancefloors.</p>
-            <div class="divider">
-                <span class="line"></span>
-                <svg class="sigil sigil--sm"><use href="#sigil"/></svg>
-                <span class="line"></span>
-            </div>
-        </header>
-        <div class="music-grid reveal">
-            <div class="music-card">
-                <iframe
-                    class="spotify-embed"
-                    src="https://open.spotify.com/embed/track/0JDiFWqAa7exA8zh53D4JG?utm_source=generator&theme=0"
-                    allowfullscreen=""
-                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                    loading="lazy">
-                </iframe>
-            </div>
-        </div>
-        <div class="catalogue-cta reveal">
-            <a href="https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=spotify&utm_medium=social" target="_blank" class="btn btn-ghost">
-                Open Full Catalogue
-            </a>
-            <p class="platforms-pivot">Also on Apple Music, Amazon Music, SoundCloud — <a href="/links">every platform &rarr;</a></p>
-        </div>
-
-        <div class="catalogue-section reveal">
-            <p class="catalogue-tag">36 tracks. Every master owned. No label.</p>
-            <div class="music-grid">
-                <div class="music-card">
-                    <iframe
-                        class="spotify-embed"
-                        src="https://open.spotify.com/embed/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=generator&theme=0"
-                        allowfullscreen=""
-                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                        loading="lazy">
-                    </iframe>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══ EVENTS — Holy Rave Sunset Sessions ═══ -->
-    <section id="event">
-        <header class="section-head reveal">
-            <p class="section-eyebrow" style="color: var(--ochre);">Next Session</p>
-            <h2 id="eventTitle">Sunset <em>Sessions</em></h2>
-            <p class="section-sub" id="eventSub">Live melodic Afrohouse in Tenerife. Pay what feels right. <span id="eventDateDetail"></span></p>
-            <div class="divider">
-                <span class="line"></span>
-                <svg class="sigil sigil--sm" style="color: var(--ochre)"><use href="#sigil"/></svg>
-                <span class="line"></span>
-            </div>
-        </header>
-        <div class="event-card reveal" id="eventCard">
-            <div id="eventLoading" style="color:var(--text-mute);font-size:0.9rem;padding:2rem 0;">Loading next event...</div>
-            <div id="eventContent" style="display:none;">
-                <span class="event-badge"><span class="pin"></span><span id="eventBadgeText">Pay What Feels Right · You + 1 Friend</span></span>
-                <h3 id="eventName">Sunset <em>Sessions</em></h3>
-                <div class="event-details" id="eventDetails">
-                    <span id="eventLocation">◈ Scallywags, Puerto Colón · Tenerife South</span>
-                    <span id="eventTime">◈ 20:00 – 23:00</span>
-                    <span>◈ Melodic Afrohouse · Organic House · Sunset Sessions</span>
-                    <span>◈ Come as you are — no dress code, no faith test</span>
-                </div>
-                <div class="spots-indicator" id="spotsIndicator">
-                    <span class="count" id="spotsCount">—</span> spots left of <span id="spotsTotal">50</span>
-                </div>
-
-                <!-- Social proof ticker -->
-                <p style="font-size:0.8rem;color:var(--text-mute);margin-bottom:0.25rem;letter-spacing:0.03em;min-height:1.6rem;transition:opacity 0.4s ease;" id="homeTicker"><span id="homeTickerName" style="color:var(--ochre);font-weight:500;">—</span></p>
-
-                <!-- Velocity -->
-                <p style="font-size:0.72rem;color:var(--text-mute);margin-bottom:1rem;letter-spacing:0.04em;display:none;" id="homeVelocity"><strong id="homeVelocityCount" style="color:var(--ochre);">0</strong> spots taken in the last 24 hours</p>
-
-                <div style="margin:1.5rem 0 0.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-                    <a href="/holy-rave" class="btn btn-primary" id="reserveBtn">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:18px;height:18px;flex-shrink:0;">
-                            <rect x="3" y="11" width="18" height="11" rx="2"/>
-                            <line x1="7" y1="11" x2="7" y2="7" stroke-width="1.8"/>
-                            <path d="M12 15.5v.01" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M9 7c0-1.66 1.34-3 3-3s3 1.34 3 3v4H9V7z" stroke-width="1.5"/>
-                        </svg>
-                        Get Your Tickets
-                    </a>
-                </div>
-                <p style="font-size:0.75rem;color:var(--text-mute);letter-spacing:0.06em;margin-top:1rem;">
-                    Each reservation admits you + 1 friend. Pay what feels right — nobody turned away.
-                </p>
-            </div>
-            <div id="eventNoUpcoming" style="display:none;padding:2rem 0;">
-                <p style="color:var(--text-mute);font-size:0.95rem;line-height:1.7;">No upcoming events scheduled. Join the WhatsApp community to hear first.</p>
-                <a href="https://chat.whatsapp.com/KNdLsExB8sP4bVomnjkqp3?utm_source=whatsapp&utm_medium=social" target="_blank" class="btn btn-ghost" style="display:inline-flex;margin-top:1rem;">Join WhatsApp</a>
-            </div>
-            <div id="eventSoldOut" style="display:none;padding:2rem 0;">
-                <p style="color:var(--terracotta);font-size:1rem;font-family:var(--font-serif);font-style:italic;">This event is full.</p>
-                <p style="color:var(--text-mute);font-size:0.9rem;margin-top:0.5rem;">Join the waitlist on WhatsApp for the next one.</p>
-                <a href="https://chat.whatsapp.com/KNdLsExB8sP4bVomnjkqp3?utm_source=whatsapp&utm_medium=social" target="_blank" class="btn btn-ghost" style="display:inline-flex;margin-top:1rem;">Join WhatsApp</a>
-            </div>
-        </div>
-
-        <!-- Next 3 events mini-grid (hidden if events list < 2) -->
-        <div id="nextEventsWrap" style="display:none;max-width:var(--max);margin:3rem auto 0;position:relative;z-index:2;">
-            <p style="text-align:center;font-family:var(--font-serif);font-size:1.1rem;color:var(--ochre);margin-bottom:1.5rem;letter-spacing:0.08em;">More dates coming up</p>
-            <div id="nextEventsGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;"></div>
-        </div>
-    </section>
-
-    <!-- ═══ STORY ═══ -->
-    <section id="story" class="section section--narrow">
-        <header class="section-head reveal">
-            <p class="section-eyebrow">The Story</p>
-            <h2>How the Music <em>Found Him</em></h2>
-            <div class="divider">
-                <span class="line"></span>
-                <svg class="sigil sigil--sm"><use href="#sigil"/></svg>
-                <span class="line"></span>
-            </div>
-        </header>
-        <blockquote class="story-pull reveal">
-            He built a €6M empire, lost it all at thirty, and ended up living in a camper van on a beach in Tenerife.
-            One night, on his knees, he asked to be happy again the way he was as a child.
-            <em>That prayer became the music.</em>
-        </blockquote>
-        <div class="story-foot reveal">
-            <a href="/story" class="link-arrow">Read the full story <span>→</span></a>
-        </div>
-        <div class="artist-embed reveal">
-            <div class="music-card">
-                <iframe
-                    class="spotify-embed"
-                    src="https://open.spotify.com/embed/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=generator&theme=0"
-                    allowfullscreen=""
-                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                    loading="lazy">
-                </iframe>
-            </div>
-        </div>
-    </section>
-
-    <!-- ═══ EMAIL ═══ -->
-    <section class="email-section">
-        <div class="email-inner reveal">
-            <p class="section-eyebrow">Stay Close</p>
-            <h2>New track.<br><em>Every Friday.</em></h2>
-            <p class="sub">Be the first to hear every new track — and be notified when new events drop.</p>
-            <p style="font-size:0.8rem;color:var(--text-mute);margin-bottom:1.5rem;letter-spacing:0.04em;">
-                <strong id="subscriberCount" style="color:var(--ochre);">—</strong> people already subscribed
+    <header class="hub-hero">
+        <div class="wrap">
+            <p class="eyebrow reveal">Singer · Producer · Tenerife</p>
+            <h1 class="display reveal">Robert-Jan<br><em>Mastenbroek</em></h1>
+            <p class="lede reveal">
+                I sing. I built a company that raised six million euros, lost it at thirty,
+                and worked out what a good life actually costs.
             </p>
-            <form class="email-form" id="email-form" onsubmit="handleSubscribe(event)">
-                <input type="email" id="subscribe-email" placeholder="your@email.com" required autocomplete="email">
-                <button type="submit" id="subscribe-btn">Notify Me</button>
+            <div class="rule reveal" aria-hidden="true">
+                <span></span>
+                <svg class="sigil" style="width:20px;height:20px;"><use href="#sigil"/></svg>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="doors" role="navigation" aria-label="Three doors">
+        <a class="door reveal" href="/music" data-door="music">
+            <span class="door-num">01 — Music</span>
+            <h2 class="door-title">The voice</h2>
+            <p class="door-line">Melodic afrohouse sung, not just mixed. Handpan, tribal drums, Hebrew prayer over the drop. A new track every Friday.</p>
+            <span class="door-cta">Hear it <span class="arrow">→</span></span>
+        </a>
+        <a class="door reveal" href="https://priceofparadise.club/?utm_source=robertjanmastenbroek&utm_medium=referral&utm_campaign=hub" data-door="paradise">
+            <span class="door-num">02 — The club</span>
+            <h2 class="door-title">Price of Paradise</h2>
+            <p class="door-line">How to live your dream life without being a millionaire. What the life you want actually costs — roof, food, rest — and whether you can afford it.</p>
+            <span class="door-cta">Take the free class <span class="arrow">→</span></span>
+        </a>
+        <a class="door reveal" href="https://islandspots.io/go/install?src=rjm" data-door="islandspots">
+            <span class="door-num">03 — The app</span>
+            <h2 class="door-title">IslandSpots</h2>
+            <p class="door-line">Discover &amp; connect with your island. Restaurants, beaches, events and stays across 280 islands — free, no booking fees.</p>
+            <span class="door-cta">Get the app <span class="arrow">→</span></span>
+        </a>
+    </div>
+
+    <section class="band" id="listen">
+        <div class="wrap split">
+            <div class="reveal">
+                <p class="eyebrow">New track</p>
+                <h2 class="h">Every Friday.<br><em>No label.</em></h2>
+                <p class="sub" style="margin-bottom:1.6rem;">
+                    Every track written, sung and produced on the island. Every master owned.
+                </p>
+                <a class="link-quiet" href="/links">Every platform →</a>
+            </div>
+            <div class="reveal" id="embed-slot">
+                <button class="btn btn--ghost" id="load-player" style="width:100%;justify-content:center;">
+                    ▶ Play the latest
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="band" id="story">
+        <div class="wrap" style="max-width:760px;">
+            <p class="quote reveal">
+                “He built a six-million-euro platform, lost it all at thirty, and ended up living in
+                a camper van on a beach in Tenerife. One night, on his knees, he asked to be happy
+                again the way he was as a child — <em>that prayer became the music.</em>”
+            </p>
+            <a class="link-quiet reveal" href="/story">Read the full story →</a>
+        </div>
+    </section>
+
+    <section class="signup">
+        <div class="wrap reveal">
+            <p class="eyebrow">Stay close</p>
+            <h2 class="h">A track,<br><em>every Friday.</em></h2>
+            <p class="sub">New music first, and word when new shows are announced. Nothing else.</p>
+            <form class="email-form" id="email-form">
+                <input type="email" id="subscribe-email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address">
+                <button type="submit" id="subscribe-btn">Notify me</button>
             </form>
             <p class="email-success" id="email-success">You're in. See you Friday.</p>
-            <p class="email-note">No spam. Just music. Unsubscribe anytime.</p>
+            <p class="email-note">No spam. Unsubscribe anytime.</p>
         </div>
     </section>
 
-    <!-- ═══ FOOTER ═══ -->
     <footer>
-        <div class="footer-grid">
-            <div class="footer-brand">
-                <h4><svg class="sigil sigil--sm"><use href="#sigil"/></svg> Robert-Jan Mastenbroek</h4>
-                <p>Dutch producer of melodic Afrohouse with organic influences. Handpan, tribal percussion, Middle Eastern textures. Weekly Sunset Sessions in Tenerife. Creator of Holy Rave.</p>
-                <div class="social-links">
-                    <a href="https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=spotify&utm_medium=social" target="_blank" title="Spotify" aria-label="Spotify">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
-                    </a>
-                    <a href="https://music.apple.com/us/artist/robert-jan-mastenbroek/1875064180" target="_blank" title="Apple Music" aria-label="Apple Music">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                    </a>
-                    <a href="https://www.youtube.com/@robertjanmastenbroekofficial" target="_blank" title="YouTube" aria-label="YouTube">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                    </a>
-                    <a href="https://www.instagram.com/robertjanmastenbroek/?utm_source=instagram&utm_medium=social" target="_blank" title="Instagram" aria-label="Instagram">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
-                    </a>
-                    <a href="https://tiktok.com/@robertjanmastenbroek" target="_blank" title="TikTok" aria-label="TikTok">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-                    </a>
-                    <a href="https://facebook.com/rjmastenbroek" target="_blank" title="Facebook" aria-label="Facebook">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                    </a>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div class="foot-brand">
+                    <h4><svg class="sigil" aria-hidden="true"><use href="#sigil"/></svg> Robert-Jan Mastenbroek</h4>
+                    <p>Singer, producer, creator of Holy Rave. Based in Tenerife. Building things that help people live where they love.</p>
+                </div>
+                <div class="foot-col">
+                    <h5>Music</h5>
+                    <ul>
+                        <li><a href="/music">The catalogue</a></li>
+                        <li><a href="/holy-rave">Holy Rave — events</a></li>
+                        <li><a href="/story">The story</a></li>
+                        <li><a href="/press-kit">Press kit</a></li>
+                        <li><a href="/links">All platforms</a></li>
+                    </ul>
+                </div>
+                <div class="foot-col">
+                    <h5>Elsewhere</h5>
+                    <ul>
+                        <li><a href="/paradise">Price of Paradise</a></li>
+                        <li><a href="/islandspots">IslandSpots</a></li>
+                        <li><a href="/about">About</a></li>
+                        <li><a href="/offering">Support the work</a></li>
+                    </ul>
                 </div>
             </div>
-            <div class="footer-links">
-                <h5>Explore</h5>
-                <ul>
-                    <li><a href="#music">Music</a></li>
-                    <li><a href="/holy-rave">Sunset Sessions</a></li>
-                    <li><a href="/story">Story</a></li>
-                    <li><a href="/holy-rave">Holy Rave</a></li>
-                    <li><a href="/offering">Support</a></li>
-                </ul>
+            <div class="foot-bottom">
+                <p>© 2026 Robert-Jan Mastenbroek · Tenerife, Spain</p>
+                <p><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></p>
             </div>
-            <div class="footer-links">
-                <h5>Listen Now</h5>
-                <ul>
-                    <li><a href="https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=spotify&utm_medium=social" target="_blank">Spotify</a></li>
-                    <li><a href="https://music.apple.com/us/artist/robert-jan-mastenbroek/1875064180" target="_blank">Apple Music</a></li>
-                    <li><a href="https://www.youtube.com/@robertjanmastenbroekofficial" target="_blank">YouTube</a></li>
-                    <li><a href="https://www.instagram.com/robertjanmastenbroek/?utm_source=instagram&utm_medium=social" target="_blank">Instagram</a></li>
-                    <li><a href="https://tiktok.com/@robertjanmastenbroek" target="_blank">TikTok</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Robert-Jan Mastenbroek. All rights reserved.</p>
-            <p><em>Ancient Truth. Future Sound.</em></p>
         </div>
     </footer>
 
+    <div class="consent" id="consent" role="dialog" aria-label="Cookies">
+        <p>I use one analytics cookie to see which pages people actually read. No ads, no profiles, nothing sold. <a href="/privacy">Details</a>.</p>
+        <div class="consent-actions">
+            <button data-choice="denied">Decline</button>
+            <button class="accept" data-choice="granted">That's fine</button>
+        </div>
+    </div>
+
+    <script src="/assets/hub.js"></script>
+    <script src="/assets/consent.js"></script>
     <script>
-        function toggleMenu(btn) {
-            const menu = document.getElementById('navMenu');
-            const isOpen = menu.classList.toggle('active');
-            if (btn && btn.setAttribute) {
-                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-                btn.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Toggle navigation menu');
-            }
-        }
-
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    e.preventDefault();
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    document.getElementById('navMenu').classList.remove('active');
-                }
-            });
+        document.body.classList.remove('no-js');
+        document.getElementById('load-player').addEventListener('click', function () {
+            var slot = document.getElementById('embed-slot');
+            slot.innerHTML = '<iframe title="Latest track on Spotify" style="border:0;width:100%;height:152px;" src="https://open.spotify.com/embed/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=generator&theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>';
+            if (window.gtag) gtag('event', 'player_open', { page: 'hub' });
         });
-
-        async function handleSubscribe(e) {
-            e.preventDefault();
-            const btn = document.getElementById('subscribe-btn');
-            const email = document.getElementById('subscribe-email').value;
-            const success = document.getElementById('email-success');
-            const form = document.getElementById('email-form');
-            btn.textContent = '...';
-            btn.disabled = true;
-            try {
-                const res = await fetch('/api/subscribe', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ email }),
-                });
-                const data = await res.json();
-                if (data.ok) {
-                    form.style.display = 'none';
-                    success.style.display = 'block';
-                    loadSubscribers(); // Update count in-place
-                } else {
-                    throw new Error(data.error || 'Failed');
-                }
-            } catch (err) {
-                btn.textContent = 'Try Again';
-                btn.disabled = false;
-            }
-        }
-
-        // Reveal on scroll
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-        // Nav scroll state
-        const nav = document.getElementById('siteNav');
-        const onScroll = () => {
-            if (window.scrollY > 60) nav.classList.add('scrolled');
-            else nav.classList.remove('scrolled');
-        };
-        window.addEventListener('scroll', onScroll, { passive: true });
-        onScroll();
-
-        // ── Homepage velocity (from the next event) ──
-        async function loadHomeVelocity(slug) {
-            try {
-                const res = await fetch('/api/holy-rave/events/' + slug + '/velocity');
-                if (!res.ok) return;
-                const data = await res.json();
-                document.getElementById('statVelocity').textContent = data.count || '0';
-                if (data.count >= 3) {
-                    document.getElementById('statVelocity').className = 'num live';
-                    document.getElementById('homeVelocityCount').textContent = data.count;
-                    document.getElementById('homeVelocity').style.display = 'block';
-                }
-            } catch (e) {}
-        }
-
-        // ── Homepage social proof ticker ──
-        let homeTickerData = [];
-        let homeTickerIndex = 0;
-
-        async function loadHomeTicker(slug) {
-            try {
-                const res = await fetch('/api/holy-rave/events/' + slug + '/recent');
-                if (!res.ok) return;
-                homeTickerData = await res.json();
-                if (homeTickerData.length > 0) {
-                    showHomeTicker(0);
-                    setInterval(nextHomeTicker, 5000);
-                }
-            } catch (e) {}
-        }
-
-        function showHomeTicker(i) {
-            if (!homeTickerData[i]) return;
-            const el = document.getElementById('homeTickerName');
-            if (!el) return;
-            el.style.opacity = '0';
-            el.style.transition = 'opacity 0.4s ease';
-            setTimeout(() => {
-                el.textContent = homeTickerData[i].name + ' just reserved';
-                el.style.opacity = '1';
-            }, 200);
-        }
-
-        function nextHomeTicker() {
-            if (homeTickerData.length === 0) return;
-            homeTickerIndex = (homeTickerIndex + 1) % homeTickerData.length;
-            showHomeTicker(homeTickerIndex);
-        }
-
-        // ── Live data: next event + hero stats + subscriber count ──
-        async function loadNextEvent() {
-            const loading = document.getElementById('eventLoading');
-            const content = document.getElementById('eventContent');
-            const noUpcoming = document.getElementById('eventNoUpcoming');
-            const soldOut = document.getElementById('eventSoldOut');
-
-            try {
-                const res = await fetch('/api/holy-rave/events');
-                if (!res.ok) throw new Error('Failed');
-                const events = await res.json();
-                const next = events.find(e => e.status === 'upcoming');
-
-                if (!next) {
-                    loading.style.display = 'none';
-                    noUpcoming.style.display = 'block';
-                    return;
-                }
-
-                loading.style.display = 'none';
-                content.style.display = 'block';
-
-                const date = new Date(next.event_date + 'T12:00:00');
-                const day = date.toLocaleDateString('en-US', { weekday: 'long' });
-                const monthDay = date.toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
-
-                // Title
-                document.getElementById('eventTitle').innerHTML = `${monthDay} <em>· ${next.location ? next.location.split(',')[0] : 'Tenerife'}</em>`;
-
-                // Badge
-                document.getElementById('eventBadgeText').textContent = `Pay What Feels Right · ${day}`;
-
-                // Name
-                document.getElementById('eventName').innerHTML = `Sunset <em>Sessions</em>`;
-
-                // Location + time
-                document.getElementById('eventLocation').textContent = '◈ ' + (next.location || 'Tenerife');
-                document.getElementById('eventTime').textContent = '◈ ' + (next.event_time || '20:00 – 23:00');
-
-                // Date detail in subtitle
-                document.getElementById('eventDateDetail').textContent = monthDay + ' · ' + (next.event_time || '20:00') + ' · ' + (next.location || 'Tenerife');
-
-                // Spots
-                const total = next.ticket_limit || 50;
-                const remaining = next.remaining;
-                document.getElementById('spotsCount').textContent = remaining;
-                document.getElementById('spotsTotal').textContent = total;
-                const spotsEl = document.getElementById('spotsCount');
-                if (remaining <= 10 && remaining > 0) spotsEl.classList.add('urgent');
-                else spotsEl.classList.remove('urgent');
-
-                if (remaining <= 0) {
-                    content.style.display = 'none';
-                    soldOut.style.display = 'block';
-                }
-
-                // Reserve buttons → point directly to this event's page
-                const reserveBtn = document.getElementById('reserveBtn');
-                if (reserveBtn) {
-                    reserveBtn.href = '/holy-rave/' + next.slug;
-                }
-                const heroBtn = document.getElementById('heroTicketsBtn');
-                if (heroBtn) {
-                    heroBtn.href = '/holy-rave/' + next.slug;
-                    heroBtn.style.display = 'inline-flex';
-                }
-
-                // Next 3 events (skip the first one since it's the main event)
-                if (events.length > 1) {
-                    const nextEvents = events.slice(0, 3).filter(e => e.slug !== next.slug).slice(0, 2);
-                    if (nextEvents.length > 0) {
-                        const grid = document.getElementById('nextEventsGrid');
-                        grid.innerHTML = nextEvents.map(e => {
-                            const d = new Date(e.event_date + 'T12:00:00');
-                            const label = d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
-                            const imgBg = e.image_url ? 'background-image:url(' + e.image_url + ');background-size:cover;background-position:center;' : '';
-                            return '<a href="/holy-rave/' + e.slug + '" style="display:block;background:var(--card-bg);border:1px solid var(--border-faint);text-decoration:none;color:inherit;overflow:hidden;transition:all 0.4s var(--ease-warm);" onmouseover="this.style.borderColor=\'var(--terracotta)\';this.style.boxShadow=\'0 12px 36px var(--terracotta-glow)\';this.style.transform=\'translateY(-3px)\'" onmouseout="this.style.borderColor=\'\';this.style.boxShadow=\'\';this.style.transform=\'\'">' +
-                                '<div style="width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,var(--indigo-deep),var(--dark-rich));' + imgBg + ';position:relative;">' +
-                                '<div style="position:absolute;bottom:0;left:0;right:0;padding:1rem;background:linear-gradient(transparent,rgba(10,10,10,0.85));">' +
-                                '<p style="font-family:var(--font-serif);font-size:1rem;font-weight:500;color:var(--text);">Holy Rave</p>' +
-                                '<p style="font-size:0.72rem;color:var(--ochre);letter-spacing:0.06em;">' + label + ' · ' + e.remaining + ' spots left</p>' +
-                                '</div></div></a>';
-                        }).join('');
-                        document.getElementById('nextEventsWrap').style.display = 'block';
-                    }
-                }
-
-                // Hero stats
-                document.getElementById('statNextDate').textContent = monthDay.split(' ')[0] || '—';
-                document.getElementById('statSpotsLeft').textContent = remaining > 0 ? remaining : 'Full';
-                if (remaining <= 0) document.getElementById('statSpotsLeft').classList.remove('live');
-                if (remaining > 0 && remaining <= 10) document.getElementById('statSpotsLeft').classList.add('live');
-
-                // Load velocity + social proof for this event
-                loadHomeVelocity(next.slug);
-                loadHomeTicker(next.slug);
-            } catch (e) {
-                loading.textContent = 'Could not load event data.';
-            }
-        }
-
-        // Spotify listeners
-        async function loadListeners() {
-            try {
-                const res = await fetch('/api/spotify-followers');
-                if (!res.ok) return;
-                const data = await res.json();
-                const count = data.count;
-                if (count > 0) {
-                    document.getElementById('statListeners').textContent = count >= 1000 ? Math.round(count / 1000) + 'K' : count;
-                }
-            } catch (e) {}
-        }
-
-        // Subscriber count
-        async function loadSubscribers() {
-            try {
-                const res = await fetch('/api/supporters-count');
-                if (!res.ok) return;
-                const data = await res.json();
-                document.getElementById('subscriberCount').textContent = data.count || '—';
-            } catch (e) {}
-        }
-
-        loadNextEvent();
-        loadListeners();
-        loadSubscribers();
-        // Refresh event + subscriber data every 30s
-        setInterval(() => { loadNextEvent(); }, 30000);
-        setInterval(() => { loadSubscribers(); }, 60000);
     </script>
 </body>
 </html>

@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="/assets/consent.css">
+<script>
+/* Consent Mode v2 — denied until the visitor chooses */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+  analytics_storage: 'denied', wait_for_update: 500
+});
+</script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Google Analytics -->
@@ -630,8 +641,10 @@
                 <span>Robert-Jan <em>Mastenbroek</em></span>
             </a>
             <ul>
-                <li><a href="/#music">Music</a></li>
-                <li><a href="/#event">Events</a></li>
+                <li><a href="/music">Music</a></li>
+                <li><a href="/holy-rave">Events</a></li>
+                <li><a href="/paradise">Paradise</a></li>
+                <li><a href="/islandspots">IslandSpots</a></li>
                 <li><a href="/story" class="active">Story</a></li>
             </ul>
         </div>
@@ -928,5 +941,14 @@
         document.querySelectorAll('.chapter').forEach(el => observer.observe(el));
     </script>
 
+
+<div class="consent" id="consent" role="dialog" aria-label="Cookies">
+    <p>I use one analytics cookie to see which pages people actually read. No ads, no profiles, nothing sold. <a href="/privacy">Details</a>.</p>
+    <div class="consent-actions">
+        <button data-choice="denied">Decline</button>
+        <button class="accept" data-choice="granted">That's fine</button>
+    </div>
+</div>
+<script src="/assets/consent.js"></script>
 </body>
 </html>

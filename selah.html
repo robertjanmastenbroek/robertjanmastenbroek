@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="/assets/consent.css">
+<script>
+/* Consent Mode v2 — denied until the visitor chooses */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+  analytics_storage: 'denied', wait_for_update: 500
+});
+</script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SELAH — Ancient Truth. Future Sound. | Tenerife</title>
@@ -977,5 +988,14 @@
     });
   </script>
 
+
+<div class="consent" id="consent" role="dialog" aria-label="Cookies">
+    <p>I use one analytics cookie to see which pages people actually read. No ads, no profiles, nothing sold. <a href="/privacy">Details</a>.</p>
+    <div class="consent-actions">
+        <button data-choice="denied">Decline</button>
+        <button class="accept" data-choice="granted">That's fine</button>
+    </div>
+</div>
+<script src="/assets/consent.js"></script>
 </body>
 </html>
