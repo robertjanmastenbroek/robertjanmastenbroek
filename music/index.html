@@ -25,11 +25,11 @@
     <meta property="og:title" content="Robert-Jan Mastenbroek — singer and producer, melodic afrohouse">
     <meta property="og:description" content="Singer and producer of melodic afrohouse. Weekly sunset sessions in Tenerife. New track every week — every master owned.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://robertjanmastenbroek.com/images/og-image.png">
+    <meta property="og:image" content="https://robertjanmastenbroek.com/images/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://robertjanmastenbroek.com/images/og-image.png">
+    <meta name="twitter:image" content="https://robertjanmastenbroek.com/images/og-image.jpg">
     <meta name="theme-color" content="#0a0a0a">
     <link rel="canonical" href="https://robertjanmastenbroek.com/">
     <script type="application/ld+json">
@@ -39,7 +39,7 @@
       "name": "Robert-Jan Mastenbroek",
       "alternateName": "RJM",
       "url": "https://robertjanmastenbroek.com",
-      "image": "https://robertjanmastenbroek.com/images/og-image.png",
+      "image": "https://robertjanmastenbroek.com/images/og-image.jpg",
       "description": "Dutch producer of melodic Afrohouse with organic influences. Creator of Holy Rave and Sunset Sessions in Tenerife.",
       "genre": ["Melodic Afrohouse", "Organic House", "Afro House", "Ethnic Electronic", "Middle Eastern Electronic"],
       "foundingLocation": {
@@ -1044,7 +1044,7 @@
             grid-template-columns: 2fr 1fr 1fr;
             gap: 4rem;
         }
-        .footer-brand h4 {
+        .footer-brand .footer-title {
             font-family: var(--font-serif);
             font-size: 1.5rem;
             font-weight: 500;
@@ -1054,7 +1054,7 @@
             align-items: center;
             gap: 0.75rem;
         }
-        .footer-brand h4 .sigil { color: var(--ochre); }
+        .footer-brand .footer-title .sigil { color: var(--ochre); }
         .footer-brand p {
             color: var(--text-soft);
             font-size: 0.92rem;
@@ -1062,7 +1062,7 @@
             font-weight: 300;
             max-width: 440px;
         }
-        .footer-links h5 {
+        .footer-links .footer-head {
             font-size: 0.72rem;
             text-transform: uppercase;
             letter-spacing: 0.28em;
@@ -1118,7 +1118,7 @@
             gap: 1rem;
         }
         .footer-bottom p {
-            color: var(--text-mute);
+            color: #8a8176;
             font-size: 0.78rem;
             letter-spacing: 0.08em;
         }
@@ -1249,6 +1249,7 @@
         </div>
     </nav>
 
+    <main>
     <!-- ═══ HERO ═══ -->
     <section class="hero">
         <div class="atmosphere"></div>
@@ -1354,7 +1355,7 @@
         <div class="music-grid reveal">
             <div class="music-card">
                 <iframe
-                    class="spotify-embed"
+                    class="spotify-embed" title="Spotify player — Robert-Jan Mastenbroek"
                     src="https://open.spotify.com/embed/track/0JDiFWqAa7exA8zh53D4JG?utm_source=generator&theme=0"
                     allowfullscreen=""
                     allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
@@ -1374,7 +1375,7 @@
             <div class="music-grid">
                 <div class="music-card">
                     <iframe
-                        class="spotify-embed"
+                        class="spotify-embed" title="Spotify player — Robert-Jan Mastenbroek"
                         src="https://open.spotify.com/embed/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=generator&theme=0"
                         allowfullscreen=""
                         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
@@ -1473,7 +1474,7 @@
         <div class="artist-embed reveal">
             <div class="music-card">
                 <iframe
-                    class="spotify-embed"
+                    class="spotify-embed" title="Spotify player — Robert-Jan Mastenbroek"
                     src="https://open.spotify.com/embed/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=generator&theme=0"
                     allowfullscreen=""
                     allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
@@ -1501,12 +1502,14 @@
         </div>
     </section>
 
+    </main>
+
     <!-- ═══ FOOTER ═══ -->
     <footer>
         <div class="footer-grid">
             <div class="footer-brand">
-                <h4><svg class="sigil sigil--sm"><use href="#sigil"/></svg> Robert-Jan Mastenbroek</h4>
-                <p>Singer and producer of melodic afrohouse with organic influences. Handpan, tribal percussion, Middle Eastern textures. Creator of Holy Rave. Also behind <a href="/paradise" style="color:var(--ochre);text-decoration:none;">Price of Paradise</a> and <a href="/islandspots" style="color:var(--ochre);text-decoration:none;">IslandSpots</a>.</p>
+                <p class="footer-title"><svg class="sigil sigil--sm"><use href="#sigil"/></svg> Robert-Jan Mastenbroek</p>
+                <p>Singer and producer of melodic afrohouse with organic influences. Handpan, tribal percussion, Middle Eastern textures. Creator of Holy Rave. Also behind <a href="/paradise" style="color:var(--ochre);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(200,136,58,0.45);">Price of Paradise</a> and <a href="/islandspots" style="color:var(--ochre);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(200,136,58,0.45);">IslandSpots</a>.</p>
                 <div class="social-links">
                     <a href="https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=spotify&utm_medium=social" target="_blank" title="Spotify" aria-label="Spotify">
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
@@ -1529,7 +1532,7 @@
                 </div>
             </div>
             <div class="footer-links">
-                <h5>Explore</h5>
+                <p class="footer-head">Explore</p>
                 <ul>
                     <li><a href="#music">Music</a></li>
                     <li><a href="/holy-rave">Sunset Sessions</a></li>
@@ -1539,7 +1542,7 @@
                 </ul>
             </div>
             <div class="footer-links">
-                <h5>Listen Now</h5>
+                <p class="footer-head">Listen Now</p>
                 <ul>
                     <li><a href="https://open.spotify.com/artist/2Seaafm5k1hAuCkpdq7yds?utm_source=spotify&utm_medium=social" target="_blank">Spotify</a></li>
                     <li><a href="https://music.apple.com/us/artist/robert-jan-mastenbroek/1875064180" target="_blank">Apple Music</a></li>

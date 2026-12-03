@@ -1,4 +1,5 @@
 const express = require('express');
+const compression = require('compression');
 const session = require('express-session');
 const rateLimit = require('express-rate-limit');
 const multer = require('multer');
@@ -413,7 +414,28 @@ app.get('/holy-rave/:slug', async (req, res) => {
   res.sendFile(path.join(__dirname, 'holy-rave', 'index.html'));
 });
 
-app.use(express.static(path.join(__dirname)));
+// ─── Compression + security headers (before static so they cover assets too) ─
+app.use(compression());
+app.use((req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+  next();
+});
+
+app.use(express.static(path.join(__dirname), {
+  setHeaders: function (res, filePath) {
+    if (/[\\/]assets[\\/]/.test(filePath)) {
+      res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+    } else if (/[\\/]images[\\/]/.test(filePath)) {
+      res.setHeader('Cache-Control', 'public, max-age=86400');
+    } else if (/\.html$/.test(filePath)) {
+      res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+    }
+  }
+}));
 
 // ─── Admin redirect (express.static 301s /admin to /admin/ but doesn't follow through)
 app.get('/admin', (req, res) => res.redirect('/admin/'));
@@ -1897,7 +1919,7 @@ app.get('*', (req, res) => {
     if (!err) return;
     res.sendFile(htmlPath, (err2) => {
       if (!err2) return;
-      res.sendFile(path.join(__dirname, 'index.html'));
+      res.status(404).sendFile(path.join(__dirname, '404.html'));
     });
   });
 });

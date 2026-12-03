@@ -15,7 +15,7 @@
     --gold-dim: rgba(212, 175, 55, 0.15);
     --text: #f5f1e8;
     --text-soft: #c9c4b6;
-    --text-mute: #7a7266;
+    --text-mute: #8a8176; /* WCAG AA 5.26:1 on --bg-deep (was #7a7266 at 4.24) */
     --border-faint: rgba(212, 175, 55, 0.09);
     --border-warm: rgba(200, 136, 58, 0.18);
     --terracotta: #b8532a;
@@ -405,7 +405,7 @@ footer {
 @media (min-width: 760px) {
     .foot-grid { grid-template-columns: 1.6fr 1fr 1fr; gap: 3rem; }
 }
-.foot-brand h4 {
+.foot-brand .foot-title {
     font-family: var(--font-serif);
     font-weight: 400;
     font-size: 1.15rem;
@@ -414,9 +414,9 @@ footer {
     align-items: center;
     gap: 0.7rem;
 }
-.foot-brand h4 .sigil { width: 24px; height: 24px; }
+.foot-brand .foot-title .sigil { width: 24px; height: 24px; }
 .foot-brand p { color: var(--text-mute); font-size: 0.88rem; line-height: 1.75; margin: 0; max-width: 40ch; }
-.foot-col h5 {
+.foot-col .foot-head {
     font-size: 0.66rem;
     letter-spacing: 0.28em;
     text-transform: uppercase;

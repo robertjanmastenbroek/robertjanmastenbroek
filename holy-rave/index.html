@@ -31,10 +31,10 @@ gtag('consent', 'default', {
     <meta name="description" content="Intimate sunset sessions in Tenerife. 50 tickets, 100 people. Melodic Afrohouse · Organic House. Pay what feels right — bring a friend for free.">
     <meta property="og:title" content="Holy Rave — Sunset Sessions">
     <meta property="og:description" content="50 tickets, 100 people. One dancefloor. Pay what feels right. Every ticket includes a +1.">
-    <meta property="og:image" content="https://robertjanmastenbroek.com/images/og-image.png">
+    <meta property="og:image" content="https://robertjanmastenbroek.com/images/og-image.jpg">
     <meta property="og:url" content="https://robertjanmastenbroek.com/holy-rave">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://robertjanmastenbroek.com/images/og-image.png">
+    <meta name="twitter:image" content="https://robertjanmastenbroek.com/images/og-image.jpg">
     <meta property="og:type" content="website">
     <meta property="fb:app_id" content="61573212765627">
     <meta name="robots" content="index,follow">
@@ -2468,11 +2468,13 @@ gtag('consent', 'default', {
             const ogDesc = document.querySelector('meta[property="og:description"]');
             const fullImageUrl = event.image_url
                 ? (event.image_url.startsWith('http') ? event.image_url : window.location.origin + event.image_url)
-                : window.location.origin + '/images/og-image.png';
+                : window.location.origin + '/images/og-image.jpg';
             if (ogImage) ogImage.content = fullImageUrl;
             if (twImage) twImage.content = fullImageUrl;
             if (ogTitle) ogTitle.content = (event.title || 'Holy Rave') + ' · ' + date.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + ' · ' + (event.location || 'Tenerife');
-            if (ogDesc) ogDesc.content = '50 tickets. Pay what feels right. You + 1 friend. ' + (event.event_time || 'Sunset') + ' at ' + (event.location || 'Tenerife South') + '.';
+            if (ogDesc) ogDesc.content = event.status === 'past'
+                ? 'Past session at ' + (event.location || 'Tenerife') + '. Holy Rave is an intimate sunset session of melodic Afrohouse and organic electronic. No dress code. No faith test.'
+                : '50 tickets. Pay what feels right. You + 1 friend. ' + (event.event_time || 'Sunset') + ' at ' + (event.location || 'Tenerife South') + '.';
 
             // Event image as hero background
             const hero = document.getElementById('detailHero');
