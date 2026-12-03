@@ -1833,6 +1833,22 @@ app.get('/api/stripe/publishable-key', (req, res) => {
   res.json({ key: STRIPE_PUBLISHABLE_KEY });
 });
 
+// ─── robots.txt (must answer before the catch-all) ──────────────────────────
+app.get('/robots.txt', (req, res) => {
+  res.type('text/plain');
+  res.send([
+    'User-agent: *',
+    'Allow: /',
+    'Disallow: /admin/',
+    'Disallow: /api/',
+    'Disallow: /auth/',
+    'Disallow: /holy-rave/pay/',
+    '',
+    'Sitemap: ' + SITE_URL + '/sitemap.xml',
+    ''
+  ].join('\n'));
+});
+
 // ─── Dynamic sitemap with event URLs ────────────────────────────────────────
 app.get('/sitemap.xml', async (req, res) => {
   let eventUrls = '';
@@ -1844,7 +1860,21 @@ app.get('/sitemap.xml', async (req, res) => {
   } catch (e) {}
 
   res.setHeader('Content-Type', 'application/xml');
-  res.send('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>' + SITE_URL + '/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>' + SITE_URL + '/holy-rave</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.9</priority>\n  </url>\n  <url>\n    <loc>' + SITE_URL + '/story</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>' + SITE_URL + '/press-kit</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n  <url>\n    <loc>' + SITE_URL + '/offering</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n' + eventUrls + '</urlset>');
+  const pages = [
+    ['/',                     'weekly',  '1.0'],
+    ['/music/',               'weekly',  '0.9'],
+    ['/holy-rave',            'daily',   '0.9'],
+    ['/paradise/',            'monthly', '0.8'],
+    ['/islandspots/',         'monthly', '0.8'],
+    ['/about/',               'monthly', '0.8'],
+    ['/story/',               'monthly', '0.7'],
+    ['/press-kit/',           'monthly', '0.6'],
+    ['/offering/',            'monthly', '0.6'],
+    ['/links/',               'monthly', '0.5']
+  ].map(function(p) {
+    return '  <url>\n    <loc>' + SITE_URL + p[0] + '</loc>\n    <changefreq>' + p[1] + '</changefreq>\n    <priority>' + p[2] + '</priority>\n  </url>\n';
+  }).join('');
+  res.send('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + pages + eventUrls + '</urlset>');
 });
 
 // ─── Health check ─────────────────────────────────────────────────────────────
